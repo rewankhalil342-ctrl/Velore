@@ -1,0 +1,179 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse the Velora collection of skincare, body care and everyday accessories.">
+
+    <title>Velora | Products</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+<header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+
+        <a class="logo" href="index.html">Velora<span>.</span></a>
+
+        <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a class="active" href="products.html">Products</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="offers.html">Offers</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+<main class="container section">
+
+    <div class="page-heading">
+        <p class="eyebrow">THE COLLECTION</p>
+        <h1>Our Products</h1>
+        <p>Explore a few everyday favorites from Velora.</p>
+    </div>
+
+    <div class="search-row">
+        <label class="sr-only" for="productSearch">Search products</label>
+
+        <input
+            id="productSearch"
+            type="search"
+            placeholder="Search products..."
+        >
+
+        <span id="resultCount" aria-live="polite">6 products</span>
+    </div>
+
+    <div class="product-grid" id="productGrid">
+
+        <!-- Product 1 -->
+        <article class="product-card" data-name="soft glow face cream skincare">
+
+            <div class="product-visual">
+                <img src="images/02_Face_Cream.png" alt="Velora Face Cream">
+            </div>
+
+            <div class="product-info">
+                <span class="tag">SKINCARE</span>
+                <h2>Soft Glow Cream</h2>
+                <p>A gentle-feeling daily moisturizer.</p>
+                <strong>EGP 180</strong>
+            </div>
+
+        </article>
+
+        <!-- Product 2 -->
+        <article class="product-card" data-name="fresh start cleanser skincare">
+
+            <div class="product-visual">
+                <img src="images/03_Facial_Cleanser.png" alt="Velora Facial Cleanser">
+            </div>
+
+            <div class="product-info">
+                <span class="tag">SKINCARE</span>
+                <h2>Fresh Start Cleanser</h2>
+                <p>A simple step for your daily routine.</p>
+                <strong>EGP 150</strong>
+            </div>
+
+        </article>
+
+        <!-- Product 3 -->
+        <article class="product-card" data-name="silk touch body lotion body care">
+
+            <div class="product-visual">
+                <img src="images/04_Body_Lotion.png" alt="Velora Body Lotion">
+            </div>
+
+            <div class="product-info">
+                <span class="tag">BODY CARE</span>
+                <h2>Silk Touch Lotion</h2>
+                <p>A comforting body-care essential.</p>
+                <strong>EGP 210</strong>
+            </div>
+
+        </article>
+
+        <!-- Product 4 -->
+        <article class="product-card" data-name="daily mist body spray body care">
+
+            <div class="product-visual">
+                <img src="images/05_Body_Mist.png" alt="Velora Body Mist">
+            </div>
+
+            <div class="product-info">
+                <span class="tag">BODY CARE</span>
+                <h2>Daily Mist</h2>
+                <p>A light finishing touch for the day.</p>
+                <strong>EGP 195</strong>
+            </div>
+
+        </article>
+
+        <!-- Product 5 -->
+        <article class="product-card" data-name="soft pouch accessories">
+
+            <div class="product-visual">
+                <img src="images/06_Accessories.png" alt="Velora Accessories">
+            </div>
+
+            <div class="product-info">
+                <span class="tag">ACCESSORIES</span>
+                <h2>Soft Pouch</h2>
+                <p>Keep your small essentials together.</p>
+                <strong>EGP 120</strong>
+            </div>
+
+        </article>
+
+        <!-- Product 6 -->
+        <article class="product-card" data-name="daily hair clip accessories">
+
+            <div class="product-visual">
+                <img src="images/06_Accessories.png" alt="Velora Hair Accessories">
+            </div>
+
+            <div class="product-info">
+                <span class="tag">ACCESSORIES</span>
+                <h2>Daily Hair Clip</h2>
+                <p>A simple accessory for everyday looks.</p>
+                <strong>EGP 75</strong>
+            </div>
+
+        </article>
+
+    </div>
+
+    <p class="empty-message" id="emptyMessage" hidden>
+        No products found. Try another search.
+    </p>
+
+</main>
+
+<footer class="site-footer">
+
+    <div class="container footer-inner">
+
+        <a class="logo footer-logo" href="index.html">
+            Velora<span>.</span>
+        </a>
+
+        <p>Everyday essentials, thoughtfully chosen.</p>
+
+        <p>© 2026 Velora. All rights reserved.</p>
+
+    </div>
+
+</footer>
+
+</body>
+</html>
+```
